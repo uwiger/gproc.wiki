@@ -1,4 +1,3 @@
-
 [[The Gproc API]]
 [[Publish-Subscribe with Gproc]]
 [[Synchronization using await/1]]
