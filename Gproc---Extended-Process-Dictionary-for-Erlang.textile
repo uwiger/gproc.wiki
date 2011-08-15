@@ -1,4 +1,14 @@
-# Introduction to Gproc
+
+[[The Gproc API]]
+[[Publish-Subscribe with Gproc]]
+[[Synchronization using await/1]]
+[[System Inspection and Debugging]]
+[[Counters in Gproc]]
+[[Handling Environment Variables]]
+
+h2. Introduction to Gproc
+
+(For a more detailed background, see this "paper from the ACM SIGPLAN Erlang Workshop 2007":https://github.com/esl/gproc/raw/master/doc/erlang07-wiger.pdf)
 
 Gproc came about as an attempt to create a _searchable index_ of resources in large Erlang systems.
 
@@ -15,8 +25,8 @@ to be invented.
 
 Gproc was created as to replace these structures with one generic index. We identified two major types of resource:
 
-* Unique resources, which identify a single process. Gproc calls them 'names'
-* Non-unique resources, identifying a group of processes. Gproc calls them 'properties'
+* Unique resources, which identify a single process. Gproc calls them **names**
+* Non-unique resources, identifying a group of processes. Gproc calls them **properties**
 
 Since counters are ubiquitous in Telecoms, we added them too. Counters are like properties, but have a numeric
 'value', which can be atomically incremented, similarly to `ets:update_counter/3`.
