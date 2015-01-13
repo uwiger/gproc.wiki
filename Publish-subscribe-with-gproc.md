@@ -1,10 +1,10 @@
 Gproc properties offer a very simple way of doing publish/subscribe:
 ```erlang
-    subscribe(Event) ->
-        gproc:reg({p, l, {?MODULE, Event}}).
+subscribe(Event) ->
+    gproc:reg({p, l, {?MODULE, Event}}).
     
-    publish(Event, Data) ->
-        gproc:send({p, l, {?MODULE, Event}}, {?MODULE, Event, Data}).
+publish(Event, Data) ->
+    gproc:send({p, l, {?MODULE, Event}}, {?MODULE, Event, Data}).
 ```
 Remember that properties are non-unique, so each process can have one. The function `gproc:send(Key, Msg)`
 can either take a (unique) name as first argument, or a property. In the latter case, it will send Msg
