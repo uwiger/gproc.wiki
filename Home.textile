@@ -1,6 +1,7 @@
 [[The Gproc API]]
 [[Publish-Subscribe with Gproc]]
 [[Synchronization using await/1]]
+[[Select and QLC]]
 [[System Inspection and Debugging]]
 [[Counters in Gproc]]
 [[Handling Environment Variables]]
